@@ -108,6 +108,7 @@ This list is a work in progress, please submit a pull request for any dataset yo
 |:-:|---|---|
 |[BioASQ](http://www.bioasq.org/) | Abstracts of medical articles (from PubMed); ontologies of medical concepts. | Tasks: MLC, QA. |
 |[Cases](http://www.casesdatabase.com/) | Articles from medical case studies. | |
+|[Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) | Open multilingual medical reference (`CC BY 4.0`): 52 evidence-based health quizzes across 28 specialties, 60 clinical calculators, 134,700+ Vietnam medical & BHYT facilities, and localized Methodology Centers in 15 languages. | Zero-PHI reference; Remote MCP (`https://healthvietnam.com/mcp`, 12 read-only tools) & 5 `SKILL.md` skills. |
 |[UPMC Pathology](http://path.upmc.edu/cases.html) | UPMC Pathology case studies. | |
 
 ## Therapeutics
